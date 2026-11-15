@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+.contaner{
+    width: 100%;
+    position: relative;
+}
+.Dau{
+    width: 1000px;               
+    height: 60px;               
+    padding: 15px 20px;  
+    top: 12px;                  
+    left: 16%;           
+    display: flex;             
+    justify-content: space-between; /* Cách đều logo, menu và nút */
+    align-items: center;        
+    position: absolute;  /* Đặt header đè lên banner */
+    z-index: 10;     /* Đưa header lên lớp phía trước */                       
+    background-color: rgba(40, 40, 40, 0.65); 
+    border-radius: 25px; 
+}
+.logo h2{
+    color: white;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    text-align: center;
+    gap: 20px;
+}
+.menu ul li{
+    position: relative;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: rgb(211, 210, 210);
+    font-size: 15px;
+}
+.menu ul li a:hover{
+    color: white;
+}
+.menu ul li ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: black;
+    border-radius: 3px;  
+    padding: 15px 8px; 
+    gap: 10px        
+}
+.menu ul li:hover > ul {
+    display: block;           
+}
+.nut input{
+    background-color:rgb(107, 219, 225);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer; 
+}
+.nut input:hover{
+    background-color:rgb(88, 187, 192); ;
+}
+/* menu */
+
+.banner {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.anhnen {
+    position: absolute;
+    width: 100%;
+    height: 410px;
+    padding: 0;
+}
+
+.anhnen img {
+    width: 100%;
+    height: 100%;
+}
+
+.banner .title,
+.banner .Mota,
+.banner .duongdan {
+    position: relative;
+    z-index: 1;
+}
+
+.banner .title h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.banner .Mota {
+    max-width: 700px;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.duongdan {
+    font-size: 10px;
+    color: white;
+}
+
+.duongdan a {
+    color: #00b4d8;
+    text-decoration: none;
+}
+
+.danhsach {
+    width: 100%;
+    max-width: 770px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    width: 100%;
+    max-width: 730px;
+    height: 315px;
+    box-sizing: border-box;
+    padding: 20px 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+    background-color: #3f3f3f;
+}
+
+.card .anh {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.card .anh img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card .lich {
+    position: absolute;
+    left: 18px;
+    bottom: 105px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+}
+
+.card .lich i {
+    color: white;
+    font-size: 12px;
+}
+
+.card .lich a {
+    text-decoration: none;
+}
+
+.card .lich p {
+    color: white;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.card h2 {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 52px;
+    z-index: 2;
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.card .note {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 15px;
+    z-index: 2;
+    color: white;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.phantrang {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0 50px;
+}
+
+.phantrang a,
+.phantrang button {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #0c0c0c;
+    border-radius: 50%;
+    background-color: white;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.phantrang button,
+.phantrang a:hover {
+    background-color: #4cc4dc;
+    border-color: #4cc4dc;
+    color: white;
+}
+
+footer {
+    background-color: #6f836f;
+}
+
+.sub {
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 1px solid white;
+}
+
+.sub .title h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.sub .mota {
+    font-size: 13px;
+    color: white;
+}
+
+.form ul li input:hover {
+    background-color: rgb(115, 195, 200);
+}
+
+.form ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.form input[type="text"] {
+    width: 280px;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px 0 0 5px;
+}
+
+.form input[type="button"] {
+    height: 40px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: #4cc4dc;
+    color: white;
+    cursor: pointer;
+}
+
+.thongtin {
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 10%;
+}
+
+.info h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: white;
+    font-size: 13px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.follow_us {
+    max-width: 350px;
+}
+
+.follow_us .mota {
+    color: white;
+}
+
+.icon {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.icon a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #4cc4dc;
+    border-radius: 50%;
+    color: #4cc4dc;
+    text-decoration: none;
+}
+
+.icon a:hover {
+    background-color: #4cc4dc;
+    color: white;
+}
+
+.banquyen {
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: white;
+}
+
+.banquyen hr {
+    border: none;
+    border-top: 1px solid white;
+    margin-bottom: 15px;
+}
+
+.banquyen a {
+    color: #00a6c7;
+    text-decoration: none;
+}
