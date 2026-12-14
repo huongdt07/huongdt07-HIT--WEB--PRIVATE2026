@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.block{
+    /* display: flex;*/
+    flex-wrap: wrap; 
+    /* justify-content: center;
+    align-items: center; */
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    width: 300px;
+    gap: 20px;
+    background-color: red;
+
+}
+.card{
+    background-color: white;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+}

@@ -1,0 +1,71 @@
+/* resey css*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 
+-text:
+    + text-align: left, right, center, justify
+    + text-decoration: underline; line-through;
+-font:
+    +font-size <co chu>
+    +font-family <kieu chu>
+    +font-wieght <chinh net chu đậm nhạt>
+    +font-style: italic <in nghieng chu>
+-color: 
+    <màu chữ: redd,rgba,#fffff>
+-background:
+
+-box model: quy tắc trong thẻ html, trên trang web all mọi thứ là 1 cái hộp 
+    + content: nội dung 
+
+    + padding: là khoảng cách giữa border và content, trong suốt, ko nhận gtri âm (thay cho width-height)
+        ~pd-left: khoảng trống bên trái
+        ~pd-right,top,botton
+        => padding: 10px 20px 50px 45px // ghi chung
+        ~ bthg đi thi hay viết như này:
+        pd: 8px 12px (kc của top-right)
+
+    + border: đg viền bao quanh padding & content
+        ~border: left,right,top, botton,style,width
+        ~border: 5px solid black //shorthend-solid: kieu vien-viền đậm màu đen dày 5px-đi thi vt v cho nhanh
+    + margin: khoảng cách bên ngoài đg viền trên dưới trái phải giữa các phần tử (or dùng gap: px;) // k/c giua cac card nho
+-:hover làm cái menu đa cấp-tro chuot thi doi mau
+ 
+link icon để bên trên link css
+*/
+
+/* text */
+h1{
+    text-align: center; /*căn giữa  */
+    text-align:justify; /* căn đều 2 bên */
+    text-decoration: underline;
+    /* gach chan */
+    text-decoration: line-through;
+    /* gach ngang chu */
+
+}
+p{
+    font-weight: bold; 
+    /* chu dam */
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vn;
+    overflow: hidden;
+    flex-direction: column;
+    background-color: aquamarine;
+    gap: 16px;
+}
+.btn{
+    border: none;
+    parding: 8px 16px;
+    border-style: none;
+    cursor: pointer;  /* đổi chuột thành bàn tay */
+    border-width: 1px;  
+    /* ddoj dày của viền */
+    
+}
