@@ -56,16 +56,19 @@ for(let user of users){
     }
 }
 console.log("bai2");
+//a
 for(let user of users){
     if(user.points < 0){
         console.log(`Ten: ${user.name} - Diem thuong: ${user.referralCode}`);
     }
 }
+//b
 for(let user of users){
     if(user.points === 0){
         console.log(`Ten: ${user.name} - Diem thuong: ${user.referralCode}`);
     }
 }
+//c
 for(let user of users){
     if(typeof input === "number"){
         console.log("age đang la kiểu number");
@@ -74,18 +77,21 @@ for(let user of users){
     }
 }
 console.log("bai3");
+//a
 let tong = 0;
 for(let user of users){
     if(user.points > 0) {
         tong += user.points;
     }
 }console.log(`Tong diem thuong hop le: ${tong}`);
+//b
 for (let user of users) {
     let diem = Number(user.points);
     tong += diem * 1000;
 }
 
 console.log(`Tổng tiền quy đổi: ${tong} VNĐ`);
+//c
 let demDuong = 0;
 let demKhongDuong = 0;
 
@@ -98,3 +104,19 @@ for (let user of users) {
 }
 console.log(`Số người có điểm dương: ${demDuong}`);
 console.log(`Số người không có điểm dương: ${demKhongDuong}`);
+
+console.log("bai 4a");
+for (let user of users) {
+    if (user.points <= 0) {
+        continue;
+    }console.log(`Ten: ${user.name}`);  
+}
+console.log("Bai 4b");
+for (let user of users) {
+    if (user.id === 3) {
+        break;
+    }
+
+    console.log(`Ten: ${user.name}`);
+}
+
